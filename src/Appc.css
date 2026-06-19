@@ -1,0 +1,31 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: aqua;
+}
+.bodyy{
+    display: flex;
+    justify-content: center;
+    
+    text-align: center;
+}
+.cord{
+    height: 200px;
+    width: 300px;
+    padding: 10px;
+    background-color: aliceblue;
+    padding: 5px;
+}
+.img,.temp,.cou,.locat{
+    padding: 5px;
+}
+.latlo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+.lon,.lat{
+    display: flex;
+    flex-direction: column; 
+}

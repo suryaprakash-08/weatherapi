@@ -1,0 +1,65 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: blue;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: antiquewhite;
+    padding: 10px;
+    
+}
+.box{
+    padding-bottom: 8px;
+    
+}
+.temp,.location,.country{
+    text-align: center;
+}
+img{
+    height: 100px;
+    margin-left: 40px;
+    
+}
+.cord{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    justify-content: space-around;
+    padding: 8px;
+
+}
+.lat{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+.log{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+.cli{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.hum{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+      
+}
+.wind{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+     
+}
